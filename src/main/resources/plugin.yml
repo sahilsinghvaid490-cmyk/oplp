@@ -1,0 +1,16 @@
+name: GhostGirl
+version: 1.0.0
+main: com.ghostgirl.GhostGirlPlugin
+api-version: '1.21'
+description: Temporary ghost girl horror events
+author: GhostGirl
+
+commands:
+  ghostgirl:
+    description: GhostGirl administration command
+    permission: ghostgirl.admin
+
+permissions:
+  ghostgirl.admin:
+    description: Allows GhostGirl administration
+    default: op
